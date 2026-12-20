@@ -1,2 +1,4 @@
 node_modules/
 .env
+github-deploy-permissions.json
+github-trust-policy.json
